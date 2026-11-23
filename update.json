@@ -1,12 +1,12 @@
 {
   "slug": "schiwyair-wartung",
-  "version": "0.17.3",
-  "download_url": "https://raw.githubusercontent.com/SchiwyairGmbH/schiwyair-wartung-plugin/main/releases/schiwyair-wartung-0.17.3.zip",
-  "sha256": "226373d95c095993894be3ed51bcbada2b234e44ff2c4227c0862f87c97f6aee",
+  "version": "0.17.4",
+  "download_url": "https://raw.githubusercontent.com/SchiwyairGmbH/schiwyair-wartung-plugin/main/releases/schiwyair-wartung-0.17.4.zip",
+  "sha256": "eb887e8da266f0796169b846401a09c2781d216ce7351c40d32dd3856bd6c078",
   "requires": "6.0",
   "requires_php": "7.4",
   "tested": "7.1",
-  "released_at": "2026-11-19",
-  "signature": "ameVpulP8RPRt52td4L0HIXYtzOztuK1uSVqwy7bq0DZoHfSHNfvXWR2QE9uH5EcIci7MflJbt4IEvAr/UnFDw==",
-  "signature_v2": "GXG+FW2rMcpIJaP4lZy5CIogtBCHuRt7jD9N1GvnPfnZnpzc7USORBdyBVNe4AXu62PprdRa5eo4Q7lOcPrnDQ=="
+  "released_at": "2026-11-23",
+  "signature": "E7bOACr04ZpktxTZm9OkXqUu2kuxy6Cq6Qp9W8aS88E54DOl0Gp8GCuCNJvYEXsRy846jUV2s6dP0M4oWkvBBg==",
+  "signature_v2": "a0hCJgmF9prKiqBnVUvyu44IMlioofoh2pXrfZp2KPdhcn905SVo++zhrDeroZwbwqxI4CMYl0KYr9xwDxtdCA=="
 }
